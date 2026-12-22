@@ -19,9 +19,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-six-seven.vercel.app/api?username=thecode&show_icons=true&count_private=true&theme=transparent&title_color=03a9f4&icon_color=03a9f4&text_color=ffffff">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-six-seven.vercel.app/api?username=thecode&show_icons=true&count_private=true&theme=default">
-    <img alt="GitHub Stats" src="https://github-readme-stats-six-seven.vercel.app/api?username=thecode&show_icons=true&count_private=true&theme=default" height="165px">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=thecode&show_icons=true&count_private=true&theme=transparent&title_color=03a9f4&icon_color=03a9f4&text_color=ffffff">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=thecode&show_icons=true&count_private=true&theme=default">
+    <img alt="GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=thecode&show_icons=true&count_private=true&theme=default" height="165px">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=thecode&theme=transparent&ring=03a9f4&fire=03a9f4&currStreakLabel=03a9f4&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=c9d1d9">
